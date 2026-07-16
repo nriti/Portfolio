@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blood Tea; Darjeeling&rsquo;s Finest — Nritika Tamang</title>
+<meta name="description" content="A UX and interaction design project that makes invisible labour visible through embodied participation — a speculative tea-tasting experience exposing wage disparity in Darjeeling, designed by someone from Darjeeling.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+<div class="ruler" id="ruler" role="presentation" aria-hidden="true"></div>
+
+<header class="nav">
+  <div class="nav-inner">
+    <div class="brand">
+      <a class="brand-name" href="/index.html">NRITIKA TAMANG</a>
+      <p class="brand-role">UX &amp; PRODUCT DESIGNER</p>
+    </div>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="/index.html#work">Work</a>
+      <a href="/about.html">About</a>
+      <a href="/pdf/Nritika_tamang.pdf" target="_blank" rel="noopener">Resume</a>
+      <a href="mailto:tamangnritika@gmail.com">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <div class="cs-layout">
+    <aside class="cs-toc" aria-label="Table of contents">
+      <a class="back-home" href="/index.html">&larr; Back</a>
+    </aside>
+
+    <div class="cs-content">
+
+  <header class="cs-header">
+    <div class="cs-domains">
+      <span class="cs-pill">UX Research</span>
+      <span class="cs-pill">Interaction Design</span>
+      <span class="cs-pill">Critical Design</span>
+    </div>
+    <h1 class="cs-title">Blood Tea; Darjeeling&rsquo;s Finest</h1>
+    <p class="cs-tagline">Interaction design that reveals a problem by making people feel it, not by telling them it exists.</p>
+
+    <video class="cs-header-media" data-src="../videos/blood-tea/Darjhome.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+
+    <dl class="cs-meta">
+      <div class="cs-meta-item">
+        <dt>Role</dt>
+        <dd>Sole Designer — Research, Concept, Interaction Design, Prototyping, Exhibition</dd>
+      </div>
+      <div class="cs-meta-item">
+        <dt>Skills</dt>
+        <dd>UX Research · Interaction Design · Rapid Prototyping · Iterative User Testing · Conceptual Mapping</dd>
+      </div>
+      <div class="cs-meta-item">
+        <dt>Type</dt>
+        <dd>Academic — UNSW Master of Design, Graduate Exhibition</dd>
+      </div>
+      <div class="cs-meta-item">
+        <dt>Timeline</dt>
+        <dd>Sept 2025 – April 2026 · 10-week high-fidelity build</dd>
+      </div>
+      <div class="cs-meta-item">
+        <dt>Tools</dt>
+        <dd>Figma Make · Figma · AI-assisted ideation</dd>
+      </div>
+    </dl>
+  </header>
+
+  <!-- Section 1 — Overview: hook stat + workers + origin -->
+  <section class="cs-section" id="overview">
+    <span class="cs-eyebrow">Overview</span>
+    <h2 class="cs-heading">A Darjeeling worker earns $3.74 a day. The same tea sells for up to $69 per 50g.</h2>
+    <p class="cs-body">That $3.74 is conditional on plucking 25 kg of tea leaves in a day. The workers at the centre of this system are predominantly Nepalese-Indian women, who carry both economic exploitation and institutionalised racism, a compounding that makes their reality structurally harder to see at all.</p>
+    <p class="cs-body">I grew up in Darjeeling and have seen these conditions my whole life. Designing from Sydney, I grounded what I already knew in secondary research, so every figure on this page is defensible rather than anecdotal.</p>
+    <p class="cs-figure-caption">Daily wage figure: Tea Board of India. Retail price: 50g of First Flush Darjeeling, purchased from T2 in AUD and used in the exhibition.</p>
+  </section>
+
+  <!-- Section 2 — The Problem: discovered unawareness (research insight) + systems framing -->
+  <section class="cs-section" id="problem">
+    <span class="cs-eyebrow">The Problem</span>
+    <h2 class="cs-heading">My users didn&rsquo;t know the problem existed, so the brief wasn&rsquo;t to inform. It was to reveal.</h2>
+    <p class="cs-body">Before designing anything, I ran light interviews with classmates, who are exactly the premium-tea consumers this system relies on. They were completely unaware the wage gap existed. That reframed the whole project. The challenge wasn&rsquo;t persuading people who already cared; it was revealing a problem to an audience who didn&rsquo;t know it was there. Awareness campaigns get scrolled past, and Fair Trade labels create confidence without guaranteeing that workers benefit.</p>
+    <p class="cs-body">I mapped the issue across three layers so it wouldn&rsquo;t collapse into a single slogan: environmental (pesticide exposure harming workers&rsquo; health), social (wage disparity and colonial plantation structures), and consumer (the Fair Trade illusion). Holding all three kept the work from becoming either a political poster or a pretty object.</p>
+
+    <div class="cs-callout">How might we reveal the hidden labour inside global tea consumption, and raise awareness of wage disparity and systemic inequality for rural tea plantation workers in Darjeeling, West Bengal?</div>
+  </section>
+
+  <!-- Section 3 — The Experience: the three-element system, with theory folded into decisions in plain voice -->
+  <section class="cs-section" id="experience">
+    <span class="cs-eyebrow">The Experience</span>
+    <h2 class="cs-heading">So I stopped trying to inform people, and built something they&rsquo;d feel.</h2>
+    <p class="cs-body">Blood Tea; Darjeeling&rsquo;s Finest turns invisible labour into an interactive experience that moves the visitor from passive consumer to active participant. Three elements worked together as one system.</p>
+
+    <div class="cs-figure">
+      <video class="cs-image" data-src="../videos/blood-tea/01bloodtea_digital_simlulation.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+      <p class="cs-figure-caption"><strong>Digital labour simulation.</strong> Participants harvest tea on an iPad prototype and earn $3.74, the daily wage. The friction is deliberate: slowness, repetition, quota pressure. Products usually hide the labour inside them; this makes you feel it. The anticipation of drinking the tea keeps people engaged through the discomfort.</p>
+    </div>
+
+    <div class="cs-figure">
+      <img class="cs-image" src="../images/blood-tea/02_proportional_pour.png" alt="The proportional pour — tea served in proportion to the simulated wage earned" loading="lazy">
+      <p class="cs-figure-caption"><strong>The proportional pour.</strong> The quantity of First Flush Darjeeling served is directly proportional to what was earned in the simulation. The moment a participant receives less tea than expected is the moment the disparity stops being a statistic and becomes something felt.</p>
+    </div>
+
+    <div class="cs-figure">
+      <img class="cs-image" src="../images/blood-tea/03_receipt.png" alt="The adversarial receipt showing retail price and days of labour behind the cup" loading="lazy">
+      <p class="cs-figure-caption"><strong>The adversarial receipt.</strong> A product hides the labour behind it; the receipt forces the two back together. Before drinking, each participant receives a receipt showing the retail price and the number of days a worker had to labour to afford that same cup. It is built to produce frustration, not sympathy, because sympathy is comfortable and doesn&rsquo;t change behaviour.</p>
+    </div>
+
+    <p class="cs-body">All five senses are engaged, sight, sound, smell, touch, taste, which makes the experience hard to detach from.</p>
+
+    <a class="cs-link" href="https://www.figma.com/make/El9WtCsuwzYJdNF9NO3oWV/Design-Interactive-Tea-Interface?fullscreen=1&amp;t=Xp3TP8opSiQDaxSU-1&amp;code-node-id=0-9" target="_blank" rel="noopener">&rarr; View the digital prototype</a>
+    <a class="cs-link" href="https://youtu.be/jGHVcEZzzZo" target="_blank" rel="noopener">&rarr; Watch the interaction on YouTube</a>
+  </section>
+
+  <!-- Section 4 — Process / iteration: four prototypes, each with a VIDEO PLACEHOLDER -->
+  <section class="cs-section" id="process">
+    <span class="cs-eyebrow">Process</span>
+    <h2 class="cs-heading">Every prototype removed something between the participant and the feeling.</h2>
+    <p class="cs-body">I tested each version with three to four target-consumer participants. In the first weeks I ran A/B comparisons between approaches; after that it was rapid iteration, with the same structured questions after every session: did you learn anything about the tea, what did you think this was, and were you frustrated using it?</p>
+
+    <h3 class="cs-subhead">Prototype 1</h3>
+    <p class="cs-body"><strong>Harvesting simulation with an earnings breakdown.</strong> People engaged with the plucking interaction, but the prototype ran too fast. The slowness and repetition <em>were</em> the empathy; losing them meant losing the point.</p>
+    <div class="cs-figure">
+      <video class="cs-image" src="../videos/blood-tea/04_Prototype01.mp4" muted loop playsinline controls preload="metadata"></video>
+      <p class="cs-figure-caption"><strong>Prototype 1.</strong> Harvesting simulation with an earnings breakdown.</p>
+    </div>
+    <p class="cs-kept-cut">Kept: the harvesting interaction. Cut: the pace — the friction was gone.</p>
+
+    <h3 class="cs-subhead">Prototype 2</h3>
+    <p class="cs-body"><strong>Five-day simulation with financial constraints.</strong> The instinct was right: anchor the experience in the wage itself. But requiring five simulated days of labour before the payoff was too long. Users gave up halfway, unsure what they were even working toward.</p>
+    <div class="cs-figure">
+      <video class="cs-image" src="../videos/blood-tea/05_Prototype02.mp4" muted loop playsinline controls preload="metadata"></video>
+      <p class="cs-figure-caption"><strong>Prototype 2.</strong> Five-day simulation with financial constraints.</p>
+    </div>
+    <p class="cs-kept-cut">Kept: the wage as the anchor. Cut: the five-day duration — people dropped off before the point.</p>
+
+    <h3 class="cs-subhead">Prototype 3</h3>
+    <p class="cs-body"><strong>Caf&eacute; framing with real-world plucking conditions.</strong> Introduced as a caf&eacute; experience: users placed an order, entered a simulation with real variables like rainfall and steep slopes slowing the harvest, and received a cup at the end. The framing and the sensory payoff worked. But the confrontation stayed vague. A tester&rsquo;s feedback pinned it: translating &ldquo;$69 for 50g of leaves&rdquo; into a single cup just wasn&rsquo;t connecting.</p>
+    <div class="cs-figure">
+      <video class="cs-image" src="../videos/blood-tea/06_Prototype03.mp4" muted loop playsinline controls preload="metadata"></video>
+      <p class="cs-figure-caption"><strong>Prototype 3.</strong> Caf&eacute; framing with real-world plucking conditions.</p>
+    </div>
+    <p class="cs-kept-cut">Kept: the caf&eacute; framing. Cut: nothing yet — the confrontation still had no force.</p>
+
+    <h3 class="cs-subhead">Prototype 4 — Final</h3>
+    <p class="cs-body"><strong>One day, one wage, one cup.</strong> Compressed to a single simulated day: you earn $3.74 for a cup, with real-world constraints embedded throughout. The adversarial receipt replaced the raw price comparison, showing both the retail cost and the equivalent days of labour behind that cup. Labour, time, reward and confrontation finally land as one continuous loop. I iterated the final interface through 66 versions in Figma Make before it worked.</p>
+    <div class="cs-figure">
+      <video class="cs-image" src="../videos/blood-tea/07_Prototype04.mp4" muted loop playsinline controls preload="metadata"></video>
+      <p class="cs-figure-caption"><strong>Prototype 4 — Final.</strong> One day, one wage, one cup.</p>
+    </div>
+
+    <div class="cs-callout">The experience needed one compression for every expansion. Five days became one, $69 became days of labour, awareness became confrontation. Each prototype removed something that was getting between the participant and the feeling.</div>
+  </section>
+
+  <!-- Section 5 — The Decision: ethical judgment, tied to the origin choice -->
+  <section class="cs-section" id="decision">
+    <span class="cs-eyebrow">The Decision</span>
+    <h2 class="cs-heading">I chose structural inequality over personal narrative, deliberately.</h2>
+    <p class="cs-body">A worker&rsquo;s story would have made the project more personal, and I chose not to use one. Flattening lived experience into consumable content, as with the coverage around Rana Plaza, risks exploiting the very people the work means to represent. Making the system the subject, rather than a person, was an ethical position, not a limitation. It is also why I kept my own story out of the exhibition and put it into the research instead.</p>
+    <p class="cs-body">The discomfort was the mechanism. I calibrated the friction to produce empathy without losing participants, and the receipt moment was designed for frustration over sympathy, always, because frustration is what makes a comfortable consumer stop and look.</p>
+  </section>
+
+  <!-- Section 6 — Recognition: award sits after the work earns it -->
+  <section class="cs-section" id="recognition">
+    <span class="cs-eyebrow">Recognition</span>
+    <h2 class="cs-heading">Selected from 111 projects for the Convenor&rsquo;s Award.</h2>
+    <p class="cs-body">Recognised for the clarity and depth of its design proposition at the Circular Resonance 2026 graduate exhibition.</p>
+
+    <blockquote class="cs-quote">
+      <p>&ldquo;Connected research, interaction, taste, discomfort, and reflection in a compelling way.&rdquo;</p>
+      <cite>— Jury feedback, Circular Resonance 2026</cite>
+    </blockquote>
+  </section>
+
+  <!-- Section 7 — Reflection / outcome: audience effect closes; limits sit as a mid-aside, not the last word -->
+  <section class="cs-section" id="reflection">
+    <span class="cs-eyebrow">Reflection</span>
+    <h2 class="cs-heading">People came for the tea, and left unsettled.</h2>
+    <p class="cs-body">The real tea was the hook. Students came over to taste First Flush Darjeeling, and I watched more than ten of them work through the whole simulation on their own, when I wasn&rsquo;t even at the table. Some asked for the tea they&rsquo;d earned by finishing it. They arrived as consumers and left having felt the thing most awareness campaigns only state.</p>
+
+    <div class="cs-figure">
+      <!-- SWAP-IN when ready (delete the grey box div below). Uses the site's lazy-video pattern (data-src, no autoplay attribute — lazy-video.js plays it once it scrolls into view):
+           <video class="cs-image" data-src="../videos/blood-tea/EXHIBITION-SETUP.mp4" muted loop playsinline preload="none" aria-hidden="true"></video> -->
+      <div class="cs-image" aria-hidden="true"></div>
+      <p class="cs-figure-caption"><strong>Exhibition set-up — video placeholder.</strong> Drop the exhibition set-up clip in here.</p>
+    </div>
+
+    <div class="cs-figure">
+      <!-- SWAP-IN when ready (delete the grey box div below). Clip still to capture:
+           <video src="../videos/blood-tea/STUDENT-INTERACTION.mp4" style="width:100%;display:block;border-radius:12px;" muted loop playsinline controls preload="metadata"></video> -->
+      <div class="cs-image" aria-hidden="true"></div>
+      <p class="cs-figure-caption"><strong>Student interacting with the prototype — video placeholder (still to film).</strong> A person working through the simulation in class is the strongest audience-effect evidence you can show; capture it before the exhibition is packed down.</p>
+    </div>
+
+    <div class="cs-callout">I hold two limits openly. A simulation can&rsquo;t fully represent the long-term reality of this labour, and critical design can stay inside exhibition walls rather than producing structural change. I don&rsquo;t resolve these away.</div>
+
+    <p class="cs-body">But the method carries. Designing an experience that reveals a problem by making someone feel it, rather than telling them it exists, is how I approach UX: start from what the user can&rsquo;t yet see, and build the interaction that changes it.</p>
+  </section>
+
+      <div class="cs-project-nav">
+        <a class="cs-nav-btn" href="/work/reco.html">
+          <span class="cs-nav-eyebrow">Previous Project</span>
+          <span class="cs-nav-name">&larr; ReCo Digital</span>
+        </a>
+        <a class="cs-nav-btn cs-nav-next" href="/work/softy-safety.html">
+          <span class="cs-nav-eyebrow">Next Project</span>
+          <span class="cs-nav-name">Softy Safety &rarr;</span>
+        </a>
+      </div>
+
+    </div>
+  </div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-left">
+      <p class="footer-name">Nritika Tamang</p>
+      <p class="footer-email"><a href="mailto:tamangnritika@gmail.com">tamangnritika@gmail.com</a></p>
+    </div>
+    <div class="footer-right">
+      <a href="https://www.linkedin.com/in/nritikatamang/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="/pdf/Nritika_tamang.pdf" target="_blank" rel="noopener">Resume</a>
+      <a href="mailto:tamangnritika@gmail.com">Email</a>
+    </div>
+  </div>
+  <p class="footer-copy">&copy; 2026 Nritika Tamang. Sydney, Australia.</p>
+</footer>
+
+<script src="../ruler.js"></script>
+<script src="../cursor.js"></script>
+<script src="../toc.js"></script>
+<script src="../lazy-video.js"></script>
+</body>
+</html>

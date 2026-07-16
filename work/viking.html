@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Viking Festival Sussex Inlet — Nritika Tamang</title>
+<meta name="description" content="A festival website rebuilt around clarity — a page-by-page audit, a restructured information architecture, a documented design system, and an on-site check-in kiosk tested with users.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+<div class="ruler" id="ruler" role="presentation" aria-hidden="true"></div>
+
+<header class="nav">
+  <div class="nav-inner">
+    <div class="brand">
+      <a class="brand-name" href="/index.html">NRITIKA TAMANG</a>
+      <p class="brand-role">UX &amp; PRODUCT DESIGNER</p>
+    </div>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="/index.html#work">Work</a>
+      <a href="/about.html">About</a>
+      <a href="/pdf/Nritika_tamang.pdf" target="_blank" rel="noopener">Resume</a>
+      <a href="mailto:tamangnritika@gmail.com">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <div class="cs-layout">
+    <aside class="cs-toc" aria-label="Table of contents">
+      <a class="back-home" href="/index.html">&larr; Back</a>
+    </aside>
+
+    <div class="cs-content">
+
+      <header class="cs-header">
+        <div class="cs-domains">
+          <span class="cs-pill">Web Design</span>
+          <span class="cs-pill">Design Systems</span>
+          <span class="cs-pill">Information Architecture</span>
+        </div>
+        <h1 class="cs-title">Viking Festival Sussex Inlet</h1>
+        <p class="cs-tagline">A cluttered festival website rebuilt around clarity — audited, restructured, rebranded, and extended into an on-site check-in kiosk.</p>
+
+        <video class="cs-header-media" data-src="../videos/viking/Vikingfestivalhero.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+
+        <dl class="cs-meta">
+          <div class="cs-meta-item">
+            <dt>Role</dt>
+            <dd>Sole Designer — Heuristic Audit, Information Architecture, Visual System, Interaction Design, Prototyping</dd>
+          </div>
+          <div class="cs-meta-item">
+            <dt>Type</dt>
+            <dd>Academic — UNSW Master of Design, Graphic User Interfaces</dd>
+          </div>
+          <div class="cs-meta-item">
+            <dt>Timeline</dt>
+            <dd>June – Aug 2025</dd>
+          </div>
+          <div class="cs-meta-item">
+            <dt>Skills</dt>
+            <dd>Heuristic Audit · Information Architecture · UI Design · Design Systems · Interaction Design · Design Feedback &amp; Iteration</dd>
+          </div>
+          <div class="cs-meta-item">
+            <dt>Tools</dt>
+            <dd>Adobe Creative Cloud</dd>
+          </div>
+        </dl>
+      </header>
+
+      <!-- Section 1 — Overview -->
+      <section class="cs-section" id="overview">
+        <span class="cs-eyebrow">Overview</span>
+        <h2 class="cs-heading">The festival&rsquo;s website buried its most vital information. I rebuilt it around clarity.</h2>
+        <p class="cs-body">The Viking Festival Sussex Inlet is a community celebration of Scandinavian heritage on the NSW South Coast, but its website scattered the things visitors most needed, tickets, parking, program, map, across inconsistent pages and PDFs. I redesigned it as a structured, accessible experience: a page-by-page audit translated into a clear information hierarchy, a documented Viking-inspired design system, and a consistent navigation model, then carried the same system into an on-site check-in kiosk.</p>
+      </section>
+
+      <!-- Section 2 — The audit -->
+      <section class="cs-section" id="audit">
+        <span class="cs-eyebrow">Audit</span>
+        <h2 class="cs-heading">I audited the live site page by page, and the problems were structural, not cosmetic.</h2>
+        <p class="cs-body">Before designing anything, I ran a heuristic audit of the existing website. The failures clustered into a few clear patterns.</p>
+
+        <img class="cs-image" src="../images/viking/01analysis.png" alt="Website audit analysis, page 1" loading="lazy">
+        <img class="cs-image" src="../images/viking/02analysis.png" alt="Website audit analysis, page 2" loading="lazy">
+        <img class="cs-image" src="../images/viking/03analysis.png" alt="Website audit analysis, page 3" loading="lazy">
+
+        <h3 class="cs-subblock-title">Vital info was hard to find</h3>
+        <p class="cs-body">Parking, program, and the festival map lived in downloadable PDFs rather than on the page; ticketing was offloaded entirely to an external, text-heavy third-party site, hiding event location, time, and parking behind another click.</p>
+
+        <h3 class="cs-subblock-title">Inconsistent visual system</h3>
+        <p class="cs-body">Promotional image widths changed page to page, and the homepage carousel swapped images and internal links every five seconds, risking cognitive overload for first-time visitors.</p>
+
+        <h3 class="cs-subblock-title">Broken hierarchy</h3>
+        <p class="cs-body">PDF links sat on the same line as the &ldquo;Buy Tickets&rdquo; button, flattening the hierarchy; internal and external links were visually indistinguishable; and a harsh colour break made a mid-page section read as the footer.</p>
+
+        <h3 class="cs-subblock-title">Buried content</h3>
+        <p class="cs-body">Key content like the First Nations Yila Healing Trail, a significant part of the festival, took several clicks to reach and wasn&rsquo;t given prominence.</p>
+      </section>
+
+      <!-- Section 3 — The restructure (IA — the UX spine) -->
+      <section class="cs-section" id="architecture">
+        <span class="cs-eyebrow">Information Architecture</span>
+        <h2 class="cs-heading">So I rebuilt the information architecture: six clear pages, with internal and external links finally distinct.</h2>
+        <p class="cs-body">I restructured the site into a clear six-page architecture, Home, About, Experience, News, Accommodation, and a dedicated Tickets page, and mapped every link, colour-coding internal versus external destinations so users always know where a click will take them. Information that had been trapped in PDFs was brought onto the pages themselves, with downloads offered as a secondary option rather than the only route. The buried Yila Healing Trail was given its own prominent placement.</p>
+        <img class="cs-image" src="../images/viking/Sitemap.png" alt="Sitemap of the restructured information architecture" loading="lazy">
+      </section>
+
+      <!-- Section 4 — The design system (kept — this is the craft; trimmed of pure ornament) -->
+      <section class="cs-section" id="design-system">
+        <span class="cs-eyebrow">Design System</span>
+        <h2 class="cs-heading">Then I built a documented design system, so the festival finally looked like itself.</h2>
+        <p class="cs-body">The redesign runs on a documented system, not one-off decisions. A primary palette of blue, maroon, and white (with brown, black, and grey as secondary roles) keeps text legible and CTAs consistent. Type pairs Citrus Gothic Rough for characterful Viking headings with Helvetica for readable body copy at a defined hierarchy. Nordic patterns, sword-motif headings, and wooden CTA buttons give it a cohesive festival identity, and interactive roll-over states for navigation, CTAs, and icons are specified so the build behaves predictably. The point of documenting it was reuse: the same tokens then carried, unchanged, into the kiosk.</p>
+
+        <div class="cs-gallery cs-gallery-3">
+          <img class="cs-gallery-image" src="../images/viking/colors.png" alt="Colour palette" loading="lazy">
+          <img class="cs-gallery-image" src="../images/viking/imagery.png" alt="Imagery style" loading="lazy">
+          <img class="cs-gallery-image" src="../images/viking/rollover.png" alt="Roll-over interaction states" loading="lazy">
+          <img class="cs-gallery-image" src="../images/viking/typography.png" alt="Typography system" loading="lazy">
+          <img class="cs-gallery-image" src="../images/viking/userflow.png" alt="User flow" loading="lazy">
+        </div>
+      </section>
+
+      <!-- Section 5 — Before/after pairs -->
+      <section class="cs-section" id="before-after">
+        <span class="cs-eyebrow">Before &amp; After</span>
+        <h2 class="cs-heading">The redesign puts the vital things one glance away.</h2>
+        <p class="cs-body">Placed beside the live site, the redesign carries the same content, restructured so visitors find what they need without hunting. This is a concept redesign, shown against the current live site for comparison.</p>
+
+        <div class="cs-pair-grid">
+          <figure class="cs-pair cs-pair-caption-top">
+            <figcaption>Before — Homepage</figcaption>
+            <img class="cs-pair-image" src="../images/viking/currenthomepage.jpg" alt="Current Viking Festival homepage" loading="lazy">
+          </figure>
+          <figure class="cs-pair cs-pair-caption-top">
+            <figcaption>After — Homepage</figcaption>
+            <img class="cs-pair-image" src="../images/viking/Homepage.webp" alt="Redesigned Viking Festival homepage" loading="lazy">
+          </figure>
+        </div>
+
+        <div class="cs-pair-grid">
+          <figure class="cs-pair cs-pair-caption-top">
+            <figcaption>Before — What&rsquo;s On</figcaption>
+            <img class="cs-pair-image" src="../images/viking/currentwhatson.png" alt="Current What's On page" loading="lazy">
+          </figure>
+          <figure class="cs-pair cs-pair-caption-top">
+            <figcaption>After — What&rsquo;s On</figcaption>
+            <img class="cs-pair-image" src="../images/viking/Whatson.jpg" alt="Redesigned What's On page" loading="lazy">
+          </figure>
+        </div>
+
+        <div class="cs-pair-grid">
+          <figure class="cs-pair cs-pair-caption-top">
+            <figcaption>Before — About</figcaption>
+            <img class="cs-pair-image" src="../images/viking/Aboutcurrent.png" alt="Current About page" loading="lazy">
+          </figure>
+          <figure class="cs-pair cs-pair-caption-top">
+            <figcaption>After — About</figcaption>
+            <img class="cs-pair-image" src="../images/viking/About.jpg" alt="Redesigned About page" loading="lazy">
+          </figure>
+        </div>
+
+        <div class="cs-gallery cs-gallery-3">
+          <img class="cs-gallery-image" src="../images/viking/Upcomingconcerts.jpg" alt="Redesigned Upcoming Concerts page" loading="lazy">
+          <img class="cs-gallery-image" src="../images/viking/Ticket.jpg" alt="Redesigned Tickets page" loading="lazy">
+          <img class="cs-gallery-image" src="../images/viking/Accomodation.jpg" alt="Redesigned Accommodation page" loading="lazy">
+        </div>
+        <p class="cs-figure-caption">Redesigned pages of remaining three pages.</p>
+      </section>
+
+      <!-- Section 6 — The kiosk (PROMOTED as the tested centrepiece; honest about the testing) -->
+      <section class="cs-section" id="kiosk">
+        <span class="cs-eyebrow">Kiosk</span>
+        <h2 class="cs-heading">I extended the system to an on-site kiosk, and this is the part I put in front of users.</h2>
+        <p class="cs-body">To show the system holds beyond the browser, I designed a physical festival check-in kiosk: the same palette, patterns, and motifs, a &ldquo;touch the Viking swords to start&rdquo; entry screen, and a QR-scan flow for collecting wristbands, with SMS and email fallbacks for anyone without a code.</p>
+        <p class="cs-body">I put an early version in front of about five classmates and iterated on their feedback. Two changes came directly out of it: I moved the QR-scan placement, and I rebalanced the visual hierarchy, because the primary action was reading as too small and insignificant to carry the screen. The feedback on the revised flow was that it was noticeably clearer to move through. I gathered design feedback and iterated on it rather than running a formal usability study, so this is an iteration loop, not a measured result, but it is the point in the project where a real reaction changed the design.</p>
+
+        <div class="cs-gallery cs-gallery-3">
+          <img class="cs-gallery-image" src="../images/viking/finalkiosk01.png" alt="Final kiosk design, view 1" loading="lazy">
+          <img class="cs-gallery-image" src="../images/viking/finalkiosk02.png" alt="Final kiosk design, view 2" loading="lazy">
+          <img class="cs-gallery-image" src="../images/viking/kiosktransition.png" alt="Kiosk screen transition" loading="lazy">
+        </div>
+      </section>
+
+      <!-- Section 7 — Reflection (wound moved out of the opening line) -->
+      <section class="cs-section" id="reflection">
+        <span class="cs-eyebrow">Reflection</span>
+        <h2 class="cs-heading">Building a documented system is what turned flat layouts into an interface that feels usable.</h2>
+        <p class="cs-body">The lesson that reshaped how I work: consistency isn&rsquo;t decoration. Instead of styling pages one at a time, I built a documented design system, palette, type hierarchy, pattern usage, and interaction states, and let it drive every screen and the kiosk alike. Early on, my first concepts had been critiqued as visually flat and unresolved, not yet carrying the mood of a people-oriented festival. Moving to a system-first approach is what turned that around: the next iteration landed the content, brand, and navigation far better, and the same tokens translated cleanly off-screen. A documented system is what makes a layout feel trustworthy and lets one identity hold across touchpoints.</p>
+      </section>
+
+      <div class="cs-project-nav">
+        <a class="cs-nav-btn" href="/work/softy-safety.html">
+          <span class="cs-nav-eyebrow">Previous Project</span>
+          <span class="cs-nav-name">&larr; Softy Safety</span>
+        </a>
+        <a class="cs-nav-btn cs-nav-next" href="/work/wujal-wujal.html">
+          <span class="cs-nav-eyebrow">Next Project</span>
+          <span class="cs-nav-name">Bama Festival &rarr;</span>
+        </a>
+      </div>
+
+    </div>
+  </div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-left">
+      <p class="footer-name">Nritika Tamang</p>
+      <p class="footer-email"><a href="mailto:tamangnritika@gmail.com">tamangnritika@gmail.com</a></p>
+    </div>
+    <div class="footer-right">
+      <a href="https://www.linkedin.com/in/nritikatamang/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="/pdf/Nritika_tamang.pdf" target="_blank" rel="noopener">Resume</a>
+      <a href="mailto:tamangnritika@gmail.com">Email</a>
+    </div>
+  </div>
+  <p class="footer-copy">&copy; 2026 Nritika Tamang. Sydney, Australia.</p>
+</footer>
+
+<script src="../ruler.js"></script>
+<script src="../cursor.js"></script>
+<script src="../toc.js"></script>
+<script src="../lazy-video.js"></script>
+</body>
+</html>
