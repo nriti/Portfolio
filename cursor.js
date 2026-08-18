@@ -19,13 +19,24 @@
     dot.classList.remove('is-visible');
   });
 
-  var hoverSelector = 'a, button, summary, .cs-domains .cs-pill';
+  // Linked domain pills are real <a> tags, so plain "a" already covers them.
+  // Grey (unlinked) domain pills are plain <span>s, so they're correctly
+  // left out here — hovering one won't fade the cursor, since there's
+  // nothing to click.
+  var hoverSelector = 'a, button, summary';
+
+  // Filter buttons keep the cursor fully visible on hover, instead of
+  // fading to 20% opacity like other links — otherwise they'd be hard to
+  // see while you're choosing one.
+  var noFadeSelector = '.filter-btn';
 
   document.addEventListener('mouseover', function (e) {
     var card = e.target.closest('.card');
     if (card) {
       label.textContent = card.classList.contains('card-external') ? 'View the website' : 'View case study';
       dot.classList.add('is-card-hovering');
+    } else if (e.target.closest(noFadeSelector)) {
+      // no fade — leave the cursor as-is
     } else if (e.target.closest(hoverSelector)) {
       dot.classList.add('is-hovering');
     }

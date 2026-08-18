@@ -53,7 +53,7 @@
 
     <h1 class="hook">
       <span class="hook-line">I used to design what people <a href="https://www.instagram.com/betweenculture/" target="_blank" rel="noopener" class="accent-pink hook-link">wear</a>.</span>
-      <span class="hook-line">Now I design what they <a href="#work" class="accent-purple hook-link">use</a>.</span>
+      <span class="hook-line">Now I design what they <a href="#work" class="accent-purple hook-link hook-link--cta">use</a>.</span>
     </h1>
   </section>
 
@@ -61,9 +61,20 @@
 
     <div class="project-group">
       <h2 class="group-label">Product &amp; UX Design</h2>
+
+      <!-- Filter bar: filter.js fills in the (counts) and wires up clicks.
+           Counts here are the real starting numbers, in case JS fails to load. -->
+      <div class="filter-bar" role="group" aria-label="Filter projects by discipline">
+        <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="filter-btn" data-filter="ux-design" aria-pressed="false">UX Design (4)</button>
+        <button type="button" class="filter-btn" data-filter="service-design" aria-pressed="false">Service Design (3)</button>
+        <button type="button" class="filter-btn" data-filter="web-design" aria-pressed="false">Web Design (3)</button>
+      </div>
+      <p class="filter-status" aria-live="polite">Showing all projects</p>
+
       <div class="project-list">
 
-        <a class="card" href="/work/reco.html">
+        <a class="card" href="/work/reco.html" data-disciplines="ux-design service-design web-design">
           <div class="card-image-wrap">
             <video class="card-image" data-src="videos/reco/Reco_Digital_motion.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
           </div>
@@ -72,11 +83,12 @@
               <h3 class="card-title">ReCo Digital</h3>
               <span class="card-year">2026&ndash;ongoing</span>
             </div>
+            <p class="card-tag">UX Design &middot; Service Design &middot; Web Design</p>
             <p class="card-desc">Real client UX across three streams; they hired me back on contract.</p>
           </div>
         </a>
 
-        <a class="card" href="/work/blood-tea.html">
+        <a class="card" href="/work/blood-tea.html" data-disciplines="ux-design">
           <div class="card-image-wrap">
             <video class="card-image" data-src="videos/blood-tea/Darjhome.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
           </div>
@@ -85,11 +97,12 @@
               <h3 class="card-title">Blood Tea; Darjeeling&rsquo;s Finest</h3>
               <span class="card-year">2026</span>
             </div>
+            <p class="card-tag">UX Design</p>
             <p class="card-desc">A tea-tasting experience that makes wage inequality felt. Convenor&rsquo;s Award, 1 of 111.</p>
           </div>
         </a>
 
-        <a class="card" href="/work/softy-safety.html">
+        <a class="card" href="/work/softy-safety.html" data-disciplines="ux-design">
           <div class="card-image-wrap">
             <video class="card-image" data-src="videos/softy-safety/Softysafetyhero.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
           </div>
@@ -98,11 +111,12 @@
               <h3 class="card-title">Softy Safety</h3>
               <span class="card-year">2025</span>
             </div>
+            <p class="card-tag">UX Design</p>
             <p class="card-desc">Research reframed the product: parents want one signal, &ldquo;she&rsquo;s home,&rdquo; not live tracking.</p>
           </div>
         </a>
 
-        <a class="card card-external" href="https://www.ateliersleeba.com" target="_blank" rel="noopener">
+        <a class="card card-external" href="https://www.ateliersleeba.com" target="_blank" rel="noopener" data-disciplines="web-design">
           <div class="card-image-wrap">
             <video class="card-image" data-src="videos/Atelier Sleeba/Atelier-sleeba hero.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
           </div>
@@ -111,11 +125,12 @@
               <h3 class="card-title">Atelier Sleeba</h3>
               <span class="card-year">2025&ndash;ongoing</span>
             </div>
+            <p class="card-tag">Web Design</p>
             <p class="card-desc">The live brand site for a fashion label, custom-built and still shipping updates with the founder.</p>
           </div>
         </a>
 
-        <a class="card" href="/work/viking.html">
+        <a class="card" href="/work/viking.html" data-disciplines="ux-design service-design web-design">
           <div class="card-image-wrap">
             <video class="card-image" data-src="videos/viking/Vikingfestivalhero.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
           </div>
@@ -124,11 +139,12 @@
               <h3 class="card-title">Viking Festival</h3>
               <span class="card-year">2025</span>
             </div>
+            <p class="card-tag">UX Design &middot; Service Design &middot; Web Design</p>
             <p class="card-desc">A cluttered festival site rebuilt on one design system, extended to a tested check-in kiosk.</p>
           </div>
         </a>
 
-        <a class="card" href="/work/wujal-wujal.html">
+        <a class="card" href="/work/wujal-wujal.html" data-disciplines="service-design">
           <div class="card-image-wrap">
             <img class="card-image" src="images/wujal-wujal/problem%20statement.png" alt="Bama Festival problem statement" loading="lazy">
           </div>
@@ -137,6 +153,7 @@
               <h3 class="card-title">Wujal Wujal / Bama Festival</h3>
               <span class="card-year">2025</span>
             </div>
+            <p class="card-tag">Service Design</p>
             <p class="card-desc">A community-led festival service design, built with a First Nations framework and held honestly as a proposal.</p>
           </div>
         </a>
@@ -144,27 +161,11 @@
       </div>
     </div>
 
-    <div class="project-group">
-      <h2 class="group-label">Selected craft &amp; concept</h2>
-      <div class="project-list">
-
-        <a class="card" href="/work/maiti-nepal.html">
-          <div class="card-image-wrap">
-            <video class="card-image" data-src="videos/maiti-nepal/MNhero.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
-          </div>
-          <div class="card-meta">
-            <div class="card-heading">
-              <h3 class="card-title">Maiti Nepal</h3>
-              <span class="card-year">2025</span>
-            </div>
-            <p class="card-desc">A brand identity concept where a mountain is also a mother and child.</p>
-          </div>
-        </a>
-
-      </div>
-    </div>
-
   </section>
+
+  <!-- Maiti Nepal card removed for now — the case-study file is still there,
+       just not linked from the homepage. The "Selected craft & concept"
+       group it lived in is gone too, since Maiti Nepal was its only card. -->
 
 </main>
 
@@ -186,5 +187,6 @@
 <script src="ruler.js"></script>
 <script src="cursor.js"></script>
 <script src="lazy-video.js"></script>
+<script src="filter.js"></script>
 </body>
 </html>

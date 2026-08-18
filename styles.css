@@ -115,6 +115,17 @@ img {
   display: block;
 }
 
+/* ---------- Focus states ---------- */
+/* The site had no visible focus outline before this. This fallback covers every
+   link and button on the site, so anyone tabbing through with a keyboard can
+   always see where they are. Uses :focus-visible so mouse clicks don't trigger it. */
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--accent-pink);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
 /* ---------- Ruler ---------- */
 .ruler {
   width: 100%;
@@ -298,6 +309,12 @@ img {
   border-bottom-color: currentColor;
 }
 
+/* "use" is the call-to-action link — underlined all the time, not just on hover,
+   so it reads as clickable at a glance. "wear" (the Instagram link) is untouched. */
+.hook-link--cta {
+  border-bottom-color: currentColor;
+}
+
 .accent-pink {
   color: var(--accent-pink);
 }
@@ -305,6 +322,12 @@ img {
 .accent-purple {
   color: var(--accent-purple);
 }
+
+/* ---------- Discipline system ---------- */
+/* One shared "discipline" system appears in two places: the filter buttons
+   above the project list, and the domain pills at the top of each
+   case-study page. Both point at the same slugs/hashes (e.g.
+   #service-design), so clicking either one means the same thing. */
 
 /* ---------- Projects ---------- */
 .projects {
@@ -326,6 +349,56 @@ img {
   margin-bottom: 12px;
 }
 
+/* Filter bar: "All" plus one real <button> per discipline that has 2+
+   projects. aria-pressed marks the active one; filter.js toggles it. */
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 28px;
+}
+
+.filter-btn {
+  font-family: var(--font);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  background: none;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 8px 16px;
+  cursor: pointer;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .filter-btn {
+    transition: color 0.15s ease, border-color 0.15s ease;
+  }
+}
+
+.filter-btn:hover {
+  color: var(--accent-pink);
+  border-color: var(--accent-pink);
+}
+
+/* Active state reads through weight + underline, not colour alone. */
+.filter-btn[aria-pressed="true"] {
+  color: var(--accent-pink);
+  border-color: var(--accent-pink);
+  font-weight: 800;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Announces the filtered count to everyone, not just screen-reader users. */
+.filter-status {
+  margin-bottom: 20px;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
 .project-list {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -339,6 +412,12 @@ img {
 
 .card:hover {
   transform: translateY(-3px);
+}
+
+/* .card already sets display:block, which would otherwise beat the browser's
+   default [hidden] rule — this makes the hidden attribute actually hide it. */
+.card[hidden] {
+  display: none;
 }
 
 .card-image-wrap {
@@ -390,6 +469,18 @@ img {
   font-size: 14px;
   font-weight: 500;
   color: var(--text-faint);
+}
+
+/* Discipline tag shown on each card, e.g. "Web Design · Service Design".
+   --text-muted (not --text-faint) so it stays readable — --text-faint fails
+   colour contrast at this size. */
+.card-tag {
+  margin-top: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-muted);
 }
 
 .card-desc {
@@ -613,20 +704,37 @@ video.cs-header-media {
 }
 
 .cs-domains .cs-pill {
-  background: rgba(212, 83, 126, 0.08);
-  border: 1px solid rgba(212, 83, 126, 0.35);
-  color: var(--accent-pink);
   font-size: 11px;
   letter-spacing: 0.04em;
   padding: 10px 24px;
   margin-bottom: 0;
-  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
 }
 
-.cs-domains .cs-pill:hover {
+@media (prefers-reduced-motion: no-preference) {
+  .cs-domains .cs-pill {
+    transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+  }
+}
+
+/* Pills that link to the discipline filter — pink, matches the filter bar. */
+.cs-domains a.cs-pill {
+  background: rgba(212, 83, 126, 0.08);
+  border: 1px solid rgba(212, 83, 126, 0.35);
+  color: var(--accent-pink);
+}
+
+.cs-domains a.cs-pill:hover {
   background: var(--accent-pink);
   border-color: var(--accent-pink);
   color: #FFFFFF;
+}
+
+/* Skill pills that aren't part of the discipline system (not a link) —
+   grey, so it's visually clear they're not clickable. */
+.cs-domains span.cs-pill {
+  background: rgba(107, 107, 107, 0.06);
+  border: 1px solid var(--border);
+  color: var(--text-muted);
 }
 
 .cs-heading {
